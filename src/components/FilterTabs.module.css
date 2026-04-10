@@ -1,0 +1,53 @@
+.tabs {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 99px;
+  padding: 7px 14px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text2);
+  font-family: var(--font-display);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+}
+.tab:hover { border-color: var(--border2); color: var(--text); }
+
+.tab.active {
+  color: var(--text);
+  border-color: var(--accent);
+  background: rgba(124,109,250,0.12);
+}
+
+.tab.active.today {
+  border-color: rgba(255,209,102,0.5);
+  background: rgba(255,209,102,0.08);
+  color: var(--yellow);
+}
+
+.tab.active.overdue {
+  border-color: rgba(255,77,109,0.5);
+  background: rgba(255,77,109,0.08);
+  color: var(--red);
+}
+
+.tab.active.completed {
+  border-color: rgba(6,214,160,0.5);
+  background: rgba(6,214,160,0.08);
+  color: var(--green);
+}
+
+.count {
+  background: rgba(255,255,255,0.08);
+  border-radius: 99px;
+  padding: 1px 7px;
+  font-size: 0.7rem;
+  font-family: var(--font-mono);
+}
